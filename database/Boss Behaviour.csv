@@ -1,0 +1,97 @@
+﻿Player Action,Self Hp,Mana,Heals left,Player HP,Action
+Ph Atk,< 50%,< 50%,> 3,> 50%,Cleanse
+Ph Atk,< 50%,< 50%,> 0,> 50%,Cleanse
+Ph Atk,< 50%,< 50%,0,> 50%,Defense
+Ph Atk,< 50%,> 50%,> 3,> 50%,Cleanse
+Ph Atk,< 50%,> 50%,> 0,> 50%,Cleanse
+Ph Atk,< 50%,> 50%,0,> 50%,Defense
+Ph Atk,< 50%,< 50%,> 3,< 50%,Cleanse
+Ph Atk,< 50%,< 50%,> 0,< 50%,Cleanse
+Ph Atk,< 50%,< 50%,0,< 50%,Defense
+Ph Atk,< 50%,> 50%,> 3,< 50%,Cleanse
+Ph Atk,< 50%,> 50%,> 0,< 50%,Cleanse
+Ph Atk,< 50%,> 50%,0,< 50%,Sp. Atk
+Ph Atk,>50%,< 50%,> 3,> 50%,Basic Atk
+Ph Atk,>50%,< 50%,> 0,> 50%,Defense
+Ph Atk,>50%,< 50%,0,> 50%,Defense
+Ph Atk,>50%,> 50%,> 3,> 50%,Basic Atk
+Ph Atk,>50%,> 50%,> 0,> 50%,Cleanse
+Ph Atk,>50%,> 50%,0,> 50%,Defense
+Ph Atk,>50%,< 50%,> 3,< 50%,Basic Atk
+Ph Atk,>50%,< 50%,> 0,< 50%,Basic Atk
+Ph Atk,>50%,< 50%,0,< 50%,Defense
+Ph Atk,>50%,> 50%,> 3,< 50%,Sp. Atk
+Ph Atk,>50%,> 50%,> 0,< 50%,Sp. Atk
+Ph Atk,>50%,> 50%,0,< 50%,Sp. Atk
+Sp. Atk,< 50%,< 50%,> 3,> 50%,Cleanse
+Sp. Atk,< 50%,< 50%,> 0,> 50%,Cleanse
+Sp. Atk,< 50%,< 50%,0,> 50%,Defense
+Sp. Atk,< 50%,> 50%,> 3,> 50%,Cleanse
+Sp. Atk,< 50%,> 50%,> 0,> 50%,Cleanse
+Sp. Atk,< 50%,> 50%,0,> 50%,Defense
+Sp. Atk,< 50%,< 50%,> 3,< 50%,Defense
+Sp. Atk,< 50%,< 50%,> 0,< 50%,Basic Atk
+Sp. Atk,< 50%,< 50%,0,< 50%,Basic Atk
+Sp. Atk,< 50%,> 50%,> 3,< 50%,Sp. Atk
+Sp. Atk,< 50%,> 50%,> 0,< 50%,Sp. Atk
+Sp. Atk,< 50%,> 50%,0,< 50%,Defense
+Sp. Atk,>50%,< 50%,> 3,> 50%,Basic Atk
+Sp. Atk,>50%,< 50%,> 0,> 50%,Basic Atk
+Sp. Atk,>50%,< 50%,0,> 50%,Defense
+Sp. Atk,>50%,> 50%,> 3,> 50%,Sp. Atk
+Sp. Atk,>50%,> 50%,> 0,> 50%,Sp. Atk
+Sp. Atk,>50%,> 50%,0,> 50%,Defense
+Sp. Atk,>50%,< 50%,> 3,< 50%,Basic Atk
+Sp. Atk,>50%,< 50%,> 0,< 50%,Basic Atk
+Sp. Atk,>50%,< 50%,0,< 50%,Defense
+Sp. Atk,>50%,> 50%,> 3,< 50%,Sp. Atk
+Sp. Atk,>50%,> 50%,> 0,< 50%,Sp. Atk
+Sp. Atk,>50%,> 50%,0,< 50%,Sp. Atk
+Defend,< 50%,< 50%,> 3,> 50%,Cleanse
+Defend,< 50%,< 50%,> 0,> 50%,Cleanse
+Defend,< 50%,< 50%,0,> 50%,Basic Atk
+Defend,< 50%,> 50%,> 3,> 50%,Cleanse
+Defend,< 50%,> 50%,> 0,> 50%,Cleanse
+Defend,< 50%,> 50%,0,> 50%,Basic Atk
+Defend,< 50%,< 50%,> 3,< 50%,Cleanse
+Defend,< 50%,< 50%,> 0,< 50%,Cleanse
+Defend,< 50%,< 50%,0,< 50%,Basic Atk
+Defend,< 50%,> 50%,> 3,< 50%,Cleanse
+Defend,< 50%,> 50%,> 0,< 50%,Cleanse
+Defend,< 50%,> 50%,0,< 50%,Basic Atk
+Defend,>50%,< 50%,> 3,> 50%,Basic Atk
+Defend,>50%,< 50%,> 0,> 50%,Basic Atk
+Defend,>50%,< 50%,0,> 50%,Basic Atk
+Defend,>50%,> 50%,> 3,> 50%,Basic Atk
+Defend,>50%,> 50%,> 0,> 50%,Basic Atk
+Defend,>50%,> 50%,0,> 50%,Basic Atk
+Defend,>50%,< 50%,> 3,< 50%,Basic Atk
+Defend,>50%,< 50%,> 0,< 50%,Basic Atk
+Defend,>50%,< 50%,0,< 50%,Basic Atk
+Defend,>50%,> 50%,> 3,< 50%,Basic Atk
+Defend,>50%,> 50%,> 0,< 50%,Basic Atk
+Defend,>50%,> 50%,0,< 50%,Basic Atk
+Recover,< 50%,< 50%,> 3,> 50%,Cleanse
+Recover,< 50%,< 50%,> 0,> 50%,Cleanse
+Recover,< 50%,< 50%,0,> 50%,Basic Atk
+Recover,< 50%,> 50%,> 3,> 50%,Cleanse
+Recover,< 50%,> 50%,> 0,> 50%,Cleanse
+Recover,< 50%,> 50%,0,> 50%,Sp. Atk
+Recover,< 50%,< 50%,> 3,< 50%,Cleanse
+Recover,< 50%,< 50%,> 0,< 50%,Sp. Atk
+Recover,< 50%,< 50%,0,< 50%,Sp. Atk
+Recover,< 50%,> 50%,> 3,< 50%,Cleanse
+Recover,< 50%,> 50%,> 0,< 50%,Sp. Atk
+Recover,< 50%,> 50%,0,< 50%,Sp. Atk
+Recover,>50%,< 50%,> 3,> 50%,Basic Atk
+Recover,>50%,< 50%,> 0,> 50%,Basic Atk
+Recover,>50%,< 50%,0,> 50%,Basic Atk
+Recover,>50%,> 50%,> 3,> 50%,Sp. Atk
+Recover,>50%,> 50%,> 0,> 50%,Sp. Atk
+Recover,>50%,> 50%,0,> 50%,Sp. Atk
+Recover,>50%,< 50%,> 3,< 50%,Basic Atk
+Recover,>50%,< 50%,> 0,< 50%,Basic Atk
+Recover,>50%,< 50%,0,< 50%,Basic Atk
+Recover,>50%,> 50%,> 3,< 50%,Sp. Atk
+Recover,>50%,> 50%,> 0,< 50%,Sp. Atk
+Recover,>50%,> 50%,0,< 50%,Sp. Atk
